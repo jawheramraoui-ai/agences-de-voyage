@@ -11,7 +11,7 @@ function App() {
     <Header/>
     <main>
       <Destinations/>
-      <Formulaire/>
+      <Formulaire/>                                        
       <Reservation/>
     </main>
     <Footer/>
